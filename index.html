@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">CONTROLE DE ENTRADAS E SAÍDAS</div>
+
+<div class="menu">
+  <button id="btnLancamentos" class="active">Lançamentos</button>
+  <button id="btnEstoque">Estoque</button>
+</div>
+
+<!-- Seção Lançamentos -->
+<section id="lancamentosSection" style="display: block;">
+  <form id="formLancamento">
+    <label>Tipo: 
+      <select id="tipo" required>
+        <option value="">Selecione</option>
+        <option value="ENTRADA">ENTRADA</option>
+        <option value="SAÍDA">SAÍDA</option>
+      </select>
+    </label>
+    <label>Descrição: <input type="text" id="desc" required></label>
+    <label>Produto: <input type="text" id="produto" required></label>
+    <label>Qtd: <input type="number" id="qtd" min="1" required></label>
+    <button type="submit">Adicionar Lançamento</button>
+  </form>
+
+  <table id="lancamentosTable" border="1" cellspacing="0" cellpadding="6">
+    <thead>
+      <tr>
+        <th>DATA</th>
+        <th>TIPO</th>
+        <th>DESCRIÇÃO</th>
+        <th>PRODUTO</th>
+        <th>QTD</th>
+        <th>AÇÃO</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</section>
+
+<!-- Seção Estoque -->
+<section id="estoqueSection" style="display: none;">
+  <table id="estoqueTable" border="1" cellspacing="0" cellpadding="6">
+    <thead>
+      <tr>
+        <th>PRODUTO</th>
+        <th>ENTRADA</th>
+        <th>SAÍDA</th>
+        <th>SALDO</th>
+        <th>SITUAÇÃO</th>
+        <th>ALARME</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

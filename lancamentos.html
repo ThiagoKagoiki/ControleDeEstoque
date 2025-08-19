@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Controle de Entradas e Saídas</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="header">CONTROLE DE ENTRADAS E SAÍDAS</div>
+  <a href="index.html" class="btn menu-btn">MENU</a>
+  
+  <section id="lancamentosSection" style="display: block;">
+    <form id="formLancamento">
+      <label>Tipo: 
+        <select id="tipo" required>
+          <option value="">Selecione</option>
+          <option value="ENTRADA">ENTRADA</option>
+          <option value="SAÍDA">SAÍDA</option>
+        </select>
+      </label>
+      <label>Descrição: <input type="text" id="desc" required></label>
+      <label>Produto: <input type="text" id="produto" required></label>
+      <label>Qtd: <input type="number" id="qtd" min="1" required></label>
+      <button type="submit">Adicionar Lançamento</button>
+    </form>
+  
+  </section>
+  <table id="lancamentosTable">
+    <thead>
+      <tr>
+        <th>DATA</th>
+        <th>TIPO</th>
+        <th>DESCRIÇÃO</th>
+        <th>PRODUTO</th>
+        <th>QTD</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+</body>
+</html>
